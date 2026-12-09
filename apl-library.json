@@ -1,20 +1,20 @@
 {
-  "name": "asv",
-  "package": "asv",
-  "version": "1.0.0",
-  "title": "مكتبة asv — مكتبة asv للغة APL للغة APL",
-  "description": "مكتبة asv للغة APL. كلمات عربية للغة APL تلف حزمة asv.",
-  "entry": "asv_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "asv"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "asv"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-asv"
+ "name": "asv",
+ "package": "asv",
+ "version": "1.0.0",
+ "title": "مكتبة asv للغة APL",
+ "description": "مكتبة asv للغة APL. كلمات عربية للغة APL تلف حزمة asv.",
+ "entry": "asv_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "asv"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "asv"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-asv"
 }
