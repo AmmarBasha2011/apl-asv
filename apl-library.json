@@ -3,7 +3,7 @@
  "package": "asv",
  "version": "1.0.0",
  "title": "مكتبة asv للغة APL",
- "description": "مكتبة asv للغة APL. كلمات عربية للغة APL تلف حزمة asv.",
+ "description": "قياس أداء الكود تاريخياً بأسماء عربية: تحميل الإعدادات وتشغيل القياسات.",
  "entry": "asv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
